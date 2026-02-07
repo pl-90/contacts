@@ -1,4 +1,4 @@
-name: gateways
+name: contacts
 services:
   api:
     build:
